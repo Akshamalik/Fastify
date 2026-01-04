@@ -2,8 +2,11 @@
   "dependencies": {
     "@fastify/cors": "^11.2.0",
     "@fastify/env": "^5.0.3",
+    "@fastify/jwt": "^10.0.0",
     "@fastify/sensible": "^6.0.4",
+    "bcryptjs": "^3.0.3",
     "fastify": "^5.6.2",
+    "fastify-plugin": "^5.1.0",
     "mongoose": "^9.1.1",
     "nodemon": "^3.1.11"
   },
